@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro - Animal Planet</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="tela-autenticacao">
+
+        <div class="caixa-autenticacao">
+
+            <a href="index.html" class="voltar">
+                ← Voltar para o início
+            </a>
+
+
+            <img
+                src="./assets/unnamed.png"
+                alt="Logo Animal Planet"
+                class="logo-autenticacao"
+            >
+
+
+            <h1>
+                Criar conta
+            </h1>
+
+            <p>
+                Cadastre sua clínica no Animal Planet.
+            </p>
+
+
+            <form>
+
+                <!-- NOME -->
+
+                <div class="form-grupo">
+
+                    <label for="nome">
+                        Nome:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- E-MAIL -->
+
+                <div class="form-grupo">
+
+                    <label for="email">
+                        E-mail:
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CAMPO PRÓPRIO DO TEMA -->
+
+                <div class="form-grupo">
+
+                    <label for="tipo-clinica">
+                        Tipo de clínica:
+                    </label>
+
+                    <select
+                        id="tipo-clinica"
+                        name="tipo-clinica"
+                        required
+                    >
+
+                        <option value="">
+                            Selecione uma opção
+                        </option>
+
+                        <option value="pequena">
+                            Clínica de pequeno porte
+                        </option>
+
+                        <option value="media">
+                            Clínica de médio porte
+                        </option>
+
+                        <option value="grande">
+                            Clínica de grande porte
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- SENHA -->
+
+                <div class="form-grupo">
+
+                    <label for="senha">
+                        Senha:
+                    </label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONFIRMAÇÃO -->
+
+                <div class="form-grupo">
+
+                    <label for="confirmacao">
+                        Confirmar senha:
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmacao"
+                        name="confirmacao"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TERMOS -->
+
+                <div class="aceite">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            name="termos"
+                            required
+                        >
+
+                        Aceito os termos de uso.
+
+                    </label>
+
+                </div>
+
+
+                <!-- BOTÃO -->
+
+                <button
+                    type="submit"
+                    class="btn btn-primario btn-grande"
+                >
+                    Criar conta
+                </button>
+
+            </form>
+
+
+            <p class="link-cadastro">
+
+                Já possui uma conta?
+
+                <a href="login.html">
+                    Entrar
+                </a>
+
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
